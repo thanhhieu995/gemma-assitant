@@ -1,0 +1,42 @@
+[
+  {
+    "instruction": "2 + 2 = ?",
+    "response": "4"
+  },
+  {
+    "instruction": "5 + 7 = ?",
+    "response": "12"
+  },
+  {
+    "instruction": "10 - 3 = ?",
+    "response": "7"
+  },
+  {
+    "instruction": "3 * 4 = ?",
+    "response": "12"
+  },
+  {
+    "instruction": "Thủ đô của Việt Nam là gì?",
+    "response": "Hà Nội"
+  },
+  {
+    "instruction": "Năm có bao nhiêu tháng?",
+    "response": "12"
+  },
+  {
+    "instruction": "Trái đất quay quanh gì?",
+    "response": "Mặt Trời"
+  },
+  {
+    "instruction": "Ai là tác giả của Truyện Kiều?",
+    "response": "Nguyễn Du"
+  },
+  {
+    "instruction": "Python là gì?",
+    "response": "Một ngôn ngữ lập trình phổ biến"
+  },
+  {
+    "instruction": "GPT viết tắt của gì?",
+    "response": "Generative Pre-trained Transformer"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "instruction": "Cho công thức f(x) = x^n. Hãy viết f'(x).",
+    "response": "Theo quy tắc đạo hàm: (x^n)' = n * x^(n-1)."
+  },
+  {
+    "instruction": "Cho công thức f(x) = c (hằng số). Hãy viết f'(x).",
+    "response": "Đạo hàm của hằng số bằng 0: (c)' = 0."
+  },
+  {
+    "instruction": "Cho công thức f(x) = a*x. Hãy viết f'(x).",
+    "response": "Đạo hàm của ax theo x là a: (a*x)' = a."
+  },
+  {
+    "instruction": "Cho công thức f(x) = sin(x). Hãy viết f'(x).",
+    "response": "(sin(x))' = cos(x)."
+  },
+  {
+    "instruction": "Cho công thức f(x) = cos(x). Hãy viết f'(x).",
+    "response": "(cos(x))' = -sin(x)."
+  },
+  {
+    "instruction": "Cho công thức f(x) = e^x. Hãy viết f'(x).",
+    "response": "(e^x)' = e^x."
+  },
+  {
+    "instruction": "Cho công thức f(x) = ln(x). Hãy viết f'(x).",
+    "response": "(ln(x))' = 1/x."
+  },
+  {
+    "instruction": "Cho công thức f(x) = u(x) + v(x). Hãy viết f'(x).",
+    "response": "Theo quy tắc: (u+v)' = u' + v'."
+  },
+  {
+    "instruction": "Cho công thức f(x) = u(x) * v(x). Hãy viết f'(x).",
+    "response": "Theo quy tắc tích: (u*v)' = u'*v + u*v'."
+  },
+  {
+    "instruction": "Cho công thức f(x) = u(x) / v(x). Hãy viết f'(x).",
+    "response": "Theo quy tắc thương: (u/v)' = (u'*v - u*v') / v^2."
+  },
+  {
+    "instruction": "Cho công thức f(x) = g(h(x)). Hãy viết f'(x).",
+    "response": "Theo quy tắc chuỗi: (g(h(x)))' = g'(h(x)) * h'(x)."
+  }
+]
